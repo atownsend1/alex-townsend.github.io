@@ -2,41 +2,70 @@ body {
   background-color: #0a749ee2;
 }
 
-
 header {
+  font-family: "Mouse Memoirs", sans-serif;
   background-color: #3091e0;
   color: rgb(20, 18, 18);
   text-align: center;
-
 }
-
 
 main {
   padding: 50px, 0;
   background-color: #e1dfdfe2;
 }
 
-h3 {
-  font-size: 1rem;
+.split-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 3rem;
+  max-width: 1250px;
+  margin: auto;
 }
 
-a {
-  color: rgb(20, 18, 18)
+.intro {
+  font-family: "Arimo", sans-serif;
+  flex: 1;
+}
+
+.intro h2 {
+  font-family: "Mouse Memoirs", sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.stories .logo {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.stories .regular {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.stories .compare {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.stories {
+  padding: 3rem;
+  max-width: 1250px;
+  margin: auto;
 }
 
 footer {
+  padding: 3rem;
   background-color: #0a749ee2;
   color: #fff;
   text-align: center;
 
-}
-
-
-.preview {
-  min-height: 75px;
-  padding: 2rem 1rem;
-}
-.intro {
-  width: 250px;
-  height: auto;
 }
